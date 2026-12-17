@@ -1,0 +1,26 @@
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets & local environment
+.env
+.env.local
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime databases, caches & raw uploads
+data/*.db
+data/*.sqlite*
+data/raw/
+data/processed/
+data/ticker_cache.json
+
+# Duplicate root report copy (canonical report lives in docs/)
+FINPULSE_FINAL_PROJECT_REPORT.md
+
